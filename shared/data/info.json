@@ -1,0 +1,185 @@
+{
+  "longitude": -119.7789675,
+  "input_id": "59fd4812-860f-4b5d-a6ff-8f8dd8e820fe",
+  "link": "https://www.google.com/maps/place/T.G.+The+Handyman/data=!4m7!3m6!1s0x8094439dfcc9e07f:0xe4b157dd65d0499d!8m2!3d36.8477267!4d-119.7789675!16s%2Fg%2F11fsbyf4mg!19sChIJf-DJ_J1DlIARnUnQZd1XseQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "16479049119932893597",
+  "title": "T.G. The Handyman",
+  "categories": [
+    "Handyman/Handywoman/Handyperson"
+  ],
+  "category": "Handyman/Handywoman/Handyperson",
+  "address": "551 E El Paso Ave Apt 102, Fresno, CA 93720",
+  "open_hours": {
+    "Friday": [
+      "7 AM–6 PM"
+    ],
+    "Monday": [
+      "7 AM–6 PM"
+    ],
+    "Saturday": [
+      "Closed"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "7 AM–6 PM"
+    ],
+    "Tuesday": [
+      "7 AM–6 PM"
+    ],
+    "Wednesday": [
+      "7 AM–6 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 779-1030",
+  "plus_code": "R6XC+3C Fresno, California",
+  "review_count": 9,
+  "review_rating": 4.1,
+  "reviews_per_rating": {
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 7
+  },
+  "latitude": 36.847726699999996,
+  "longtitude": -119.7789675,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbDbWt-jCP6Ltgb2E0C5glphqmq_vfJ9CsyiGFD8kKT8IDQ0YjTmDUP0_YEDAodbR0fc0e49KKNSl4N-ZSggC39GbpVrHv1cTXpwsC5uiZ5fWlkrykKLALWwqVzicS3rwFyMA=w408-h544-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x8094439dfcc9e07f:0xe4b157dd65d0499d",
+  "street_view_url": "",
+  "place_id": "ChIJf-DJ_J1DlIARnUnQZd1XseQ",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "T.G. The Handyman (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "551 E El Paso Ave Apt 102",
+    "city": "Fresno",
+    "postal_code": "93720",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Destini Baker",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKwXqjq-qVDASAb5J5t_o_p9CodGawwKtAfUzFTBj1t5P8Lpw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Travis is awesome! I have used him twice and would recommend him to anyone. He is prompt, knowledgeable, friendly, and flexible when scheduling appointments. He cleans up after every job and makes certain to answer any question you may have before leaving! 5 star service for sure!",
+      "Images": null,
+      "When": "9 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURndWNEY1dnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/108284848192348304350/reviews?hl=en-US",
+      "posted_at_unix_micros": 1502556516659000,
+      "updated_at_unix_micros": 1502556516659000,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Travis is awesome! I have used him twice and would recommend him to anyone. He is prompt, knowledgeable, friendly, and flexible when scheduling appointments. He cleans up after every job and makes certain to answer any question you may have before leaving! 5 star service for sure!",
+      "text_translated": "",
+      "published_at": "2017-08-12T16:48:36.659Z"
+    },
+    {
+      "Name": "Linda Tiboni",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIgfmOwc2g004_BYZBzJZoPrLQ58F3jnxrQ3LL7QbTy0azTdA=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "Actually this business deserves zero stars… called him said his “girl” would call to set up an appointment, she didn’t. I followed through and she called and we set up a time for him to come. Day came and he called and said he had a “situation” and couldn’t come but would have another guy call me to do the work. Guy called said he would call and set up time to come later this week.. he didn’t. Things paid for to be picked up,  work still needs to be done and I have to start all over trying to find someone who will come. Do not use this guy or Steve Lujan.",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhbXFfeFVBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/101513019665555461631/reviews?hl=en-US",
+      "posted_at_unix_micros": 1627527765464217,
+      "updated_at_unix_micros": 1627527765464217,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Actually this business deserves zero stars… called him said his “girl” would call to set up an appointment, she didn’t. I followed through and she called and we set up a time for him to come. Day came and he called and said he had a “situation” and couldn’t come but would have another guy call me to do the work. Guy called said he would call and set up time to come later this week.. he didn’t. Things paid for to be picked up,  work still needs to be done and I have to start all over trying to find someone who will come. Do not use this guy or Steve Lujan.",
+      "text_translated": "",
+      "published_at": "2021-07-29T03:02:45.464217Z"
+    },
+    {
+      "Name": "Marie Hayes",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWPf6RfTm7WkqpsXSgRSv40kP7F3su9vqlCHsQ7GmeOKQo1J3zo=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "I had a leaky outdoors faucet that the new construction homes installed. The Handyman replaced it with a better faucet and showed me how to replace any other faucet that may leak in the future.\nHe is reliable and fair in his pricing.",
+      "Images": null,
+      "When": "4 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURPc3VfZW5nRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/118298035152581891452/reviews?hl=en-US",
+      "posted_at_unix_micros": 1656714650084317,
+      "updated_at_unix_micros": 1656714650084317,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had a leaky outdoors faucet that the new construction homes installed. The Handyman replaced it with a better faucet and showed me how to replace any other faucet that may leak in the future.\nHe is reliable and fair in his pricing.",
+      "text_translated": "",
+      "published_at": "2022-07-01T22:30:50.084317Z"
+    },
+    {
+      "Name": "Joeey Marie",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW1uNtYYaPwwJcYlPIQB3PXzRsITe_jUggklt7RCI_eQ9pqTeO7=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Travis Is The Handyman for sure super nice great scenes of humor but importantly he got the job done on a holiday where most buisness are closed. I recommend The Handyman Thank You Very Much Fantastic Job",
+      "Images": null,
+      "When": "8 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNBNTZmOXFnRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/108738075682060794854/reviews?hl=en-US",
+      "posted_at_unix_micros": 1527529335364000,
+      "updated_at_unix_micros": 1527529335364000,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Travis Is The Handyman for sure super nice great scenes of humor but importantly he got the job done on a holiday where most buisness are closed. I recommend The Handyman Thank You Very Much Fantastic Job",
+      "text_translated": "",
+      "published_at": "2018-05-28T17:42:15.364Z"
+    },
+    {
+      "Name": "Matthew White",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWXSz67_sMwDqxEbzN4IGQvoIfphLKkCHU_EVwMoUxXN4u3y0H7=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Travis did an excellent job for us, installing our ceiling fans.  Recommend his services highly.",
+      "Images": null,
+      "When": "8 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3NHBpOF93RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114866296973606680730/reviews?hl=en-US",
+      "posted_at_unix_micros": 1532040632214000,
+      "updated_at_unix_micros": 1532040632214000,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Travis did an excellent job for us, installing our ceiling fans.  Recommend his services highly.",
+      "text_translated": "",
+      "published_at": "2018-07-19T22:50:32.214Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
